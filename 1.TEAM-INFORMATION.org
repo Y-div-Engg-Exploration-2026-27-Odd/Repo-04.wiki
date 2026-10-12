@@ -1,0 +1,9 @@
+|SL.NO | Name | Roll No | USN | Email
+| 1 | SATWIK S SHET | 2555 | 01FE26BCV039 | 01fe26bcv039@kletech.ac.in |
+| 2 | SAKSHAM TONTAPUR | 2553 | 01FE26BCV037 | 01fe26bcv037@kletech.ac.in |
+| 3 | AASIM ALLAPUR | 2552 | 01FE26BCV033 | 01fe26bcv033@kletech.ac.in |
+| 4 | CHETAN KUSUGAL | 2554 | 01FE26BCV038 | 01fe26bcv038@kletech.ac.in |
+
+
+
+
