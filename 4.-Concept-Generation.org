@@ -13,5 +13,13 @@
 * 4.3 Generated concepts
 [[<img width="1600" height="242" alt="image" src="https://github.com/user-attachments/assets/e2b895ed-0286-4b48-b135-11de9f3b5f7c" />]]
 
+** design 1
+
+** design 2
+
+** design 3
+
+** design 4
+
 
 
