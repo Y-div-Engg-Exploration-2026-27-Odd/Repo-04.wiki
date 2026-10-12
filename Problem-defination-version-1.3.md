@@ -1,5 +1,0 @@
-The objective is to design and build an automated shoe polisher that cleans, waxes, and buffs footwear effortlessly in seconds. Built for ultimate convenience, the unit operates on a plug-and-play basis, requiring no adjustments or special skills while delivering consistent, high-gloss results every time.
-
-Once the ultrasonic sensor detects a shoe inside the housing, the drive motor engages the shaft assemblies. The machine first scrubs off dry dirt using stiff bristle wheels for 8 to 12 seconds, drips a measured dose of liquid polish onto the shoe, spreads it uniformly using oscillating side brushes, and finishes with high-speed microfiber buffing wheels to create a streak-free shine.
-
-The whole sequence finishes within 45 to 90 seconds per pair. Built within a ₹3,500 budget over a 12-week project timeline, the complete unit weighs under 7.5 kg and fits within a compact 450 mm × 300 mm × 250 mm footprint, accepting shoe sizes from UK 5 to UK 12. Powered by 110–230 V AC or a 12 V DC supply (40–80 W),
