@@ -56,16 +56,22 @@
 ** Interaction Details 
 |Subsystem 1	|Subsystem 2	|Subsystem 3	|	Interaction Details|
 |Spatial|	TRUE|	TRUE	|	connect to the smoothing and sensing parts of the robot |
-|Data |	TRUE	TRUE	|	shares movement details and recevies sensor signals |
-|Material|	FALSE|	FALSE	|	no material transfer between subsystems|
+|Data |	TRUE	| TRUE	|	shares movement details and recevies sensor signals |
+|Material|	FALSE |	FALSE	|	no material transfer between subsystems|
+
+
 				
 				
 |Subsystem 2	|Subsystem 1	|Subsystem 3	|Interaction Details|
 |Spatial	|TRUE	|TRUE	|	placed to smooth the floor while the robot moves |
 |Data |	TRUE|	TRUE	|	uses height readings to keep the floor level|
 |Material|	FALSE|	FALSE	|	no material transfer between subsystems |
+
+
+
+
 				
-|Subsystem 3|	|Subsystem 1	|Subsystem 2	|Interaction Details|
-|Spatial	|TRUE|	TRUE	|	sensors are placed to detect obstacles and check floor height|
-|Data |	TRUE	|TRUE		|sends sensor readings to control movement and floor smoothing|
-|Material|	FALSE	|FALSE	|	no material transfer between subsystems |
+|Subsystem 3 | Subsystem 1	|        Subsystem 2	        |Interaction Details|
+|Spatial     | TRUE	        |        TRUE	                |	 sensors are placed to detect obstacles and check floor height|
+|Data        | TRUE     	|        TRUE		        |        sends sensor readings to control movement and floor smoothing|
+|Material    | FALSE	        |        FALSE	                |	 no material transfer between subsystems |
