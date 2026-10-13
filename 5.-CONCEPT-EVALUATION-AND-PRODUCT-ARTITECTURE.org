@@ -72,6 +72,6 @@
 
 				
 |Subsystem 3 | Subsystem 1	|        Subsystem 2	        |Interaction Details|
-|Spatial     | TRUE	        |        TRUE	                |	 sensors are placed to detect obstacles and check floor height|
-|Data        | TRUE     	|        TRUE		        |        sends sensor readings to control movement and floor smoothing|
-|Material    | FALSE	        |        FALSE	                |	 no material transfer between subsystems |
+|Spatial     | TRUE	        |        TRUE	                |	 the shoe support/frame is physically connected to the sensing/control|
+|Data        | TRUE     	|        TRUE		        |        the frame itself does not send or receive control signals
+|Material    | FALSE	        |        FALSE	                |	 the shoe placed on the support comes in contact with rotating brushes and polishing liquid  |
