@@ -55,9 +55,9 @@
 
 ** Interaction Details 
 |Subsystem 1	|Subsystem 2	|Subsystem 3	|	Interaction Details|
-|Spatial|	TRUE|	TRUE	|	connect to the smoothing and sensing parts of the robot |
-|Data |	TRUE	| TRUE	|	shares movement details and recevies sensor signals |
-|Material|	FALSE |	FALSE	|	no material transfer between subsystems|
+|Spatial|	TRUE|	TRUE	|	spatially connected because the sensor/control system operates the polishing mechanism |
+|Data |	TRUE	| TRUE	|	IR sensor/pedal sends control signals to the motor |
+|Material|	FALSE |	FALSE	|	no physical material is transferred between sensing/control and polishing mechanism|
 
 
 				
