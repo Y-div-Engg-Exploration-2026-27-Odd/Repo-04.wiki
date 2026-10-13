@@ -41,8 +41,31 @@
 [[<img width="720" height="1280" alt="WhatsApp Image 2026-10-12 at 10 00 54 PM" src="https://github.com/user-attachments/assets/ae3e9bc9-6049-40f9-8b9e-98a3afb522c2" />]]
 
 * 5.3 PRODUCT ARCHITECTURE
-
+[[<img width="2752" height="1536" alt="Gemini_Generated_Image_bgnexobgnexobgne" src="https://github.com/user-attachments/assets/a780232e-1369-4a96-95ba-8bd1cdb8f9b2" />]]
 * 5.4 FUNCTION CLUSTERING
+[[<img width="744" height="440" alt="image" src="https://github.com/user-attachments/assets/e4c24f13-5668-4545-b599-9ce19cca2900" />]]
+
 
 * 5.5 INTERACTION BETWEEN SUBSYSTEM
+**  Subsystem List	
+|SL. No.|	Subsystem|
+|1|	Mobility function |
+|2|	Smoothing Function |
+|3|	Sensing Function |
 
+** Interaction Details 
+|Subsystem 1	|Subsystem 2	|Subsystem 3	|	Interaction Details|
+|Spatial|	TRUE|	TRUE	|	connect to the smoothing and sensing parts of the robot |
+|Data |	TRUE	TRUE	|	shares movement details and recevies sensor signals |
+|Material|	FALSE|	FALSE	|	no material transfer between subsystems|
+				
+				
+|Subsystem 2	|Subsystem 1	|Subsystem 3	|Interaction Details|
+|Spatial	|TRUE	|TRUE	|	placed to smooth the floor while the robot moves |
+|Data |	TRUE|	TRUE	|	uses height readings to keep the floor level|
+|Material|	FALSE|	FALSE	|	no material transfer between subsystems |
+				
+|Subsystem 3|	|Subsystem 1	|Subsystem 2	|Interaction Details|
+|Spatial	|TRUE|	TRUE	|	sensors are placed to detect obstacles and check floor height|
+|Data |	TRUE	|TRUE		|sends sensor readings to control movement and floor smoothing|
+|Material|	FALSE	|FALSE	|	no material transfer between subsystems |
