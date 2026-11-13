@@ -1,5 +1,5 @@
 *  Need statement:
-a compact and affordable semi-automatic shoe polishing machine that reduces the time, effort, and manual work required for shoe polishing
+Design and Development of a Semi-Automatic Shoe Polishing Machine with a Motorized Lead Screw Lifting Mechanism.
 
 * 3.1 Questions and Answers 
 | Sl. No. | Questions | Answer | Objective /   Function / Constraint |
